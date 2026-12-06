@@ -1,8 +1,8 @@
 [
   {
     "id": "RES_000",
-    "name": "LINKOSI",
-    "url": "https://linkosi.carrd.co/",
+    "name": "editor_wx",
+    "url": "https://s-pro-v.github.io/editor_wx/",
     "type": "WEB_SERVICE",
     "status": "ACTIVE"
   },

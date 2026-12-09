@@ -281,8 +281,8 @@
   },
   {
     "id": "RES_047",
-    "name": "EDITOR_CODE",
-    "url": "https://s-pro-v.github.io/editor_code",
+    "name": "md_vs_code",
+    "url": "https://s-pro-v.github.io/md_vs_code/",
     "type": "EXTERNAL_REPO",
     "status": "ACTIVE"
   },

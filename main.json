@@ -435,5 +435,12 @@
     "role": "worker",
     "workerId": 54,
     "createdAt": 1795190201667
+  },
+  {
+    "user": "krzysztof_p",
+    "pass": "$2a$10$NF31l9/wi1whg.8erT.EOebeeW8gqH1XgrZ1dDrzqK2lWzkuL0FvS",
+    "role": "worker",
+    "workerId": 56,
+    "createdAt": 1796825559988
   }
 ]

@@ -442,5 +442,26 @@
     "role": "worker",
     "workerId": 56,
     "createdAt": 1796825559988
+  },
+  {
+    "user": "jakub_h",
+    "pass": "$2a$10$eB8lRK4grM3LD3bvGKh2cedxRd5EoCmjw5wHDnheps9krm5zbDYc.",
+    "role": "worker",
+    "workerId": 54,
+    "createdAt": 1797948274642
+  },
+  {
+    "user": "sara_a",
+    "pass": "$2a$10$hk.rI0x5.bWJqbpmHkDrW.FNhZbOfhISapA.Drbl9sVqN0xd41JxG",
+    "role": "worker",
+    "workerId": 59,
+    "createdAt": 1797948275147
+  },
+  {
+    "user": "wiktor_o",
+    "pass": "$2a$10$1fTVsaBJetDMGVNTQtMRhOGKYx8om/.t6JttdPat1O3tpjjExWYW.",
+    "role": "worker",
+    "workerId": 60,
+    "createdAt": 1797948275736
   }
 ]

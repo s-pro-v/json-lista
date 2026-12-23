@@ -463,5 +463,19 @@
     "role": "worker",
     "workerId": 60,
     "createdAt": 1797948275736
+  },
+  {
+    "user": "mykhailo_s",
+    "pass": "$2a$10$hRXNYOh47ZQ6f10NLJcMd.hv87IBsIL06lJ48aUH.tnRG36f31lxK",
+    "role": "worker",
+    "workerId": 59,
+    "createdAt": 1798028650414
+  },
+  {
+    "user": "svitlana_c",
+    "pass": "$2a$10$DprrKtAUFu//TVhSrDTlQuZH.ZuqV.QHnRa.T2/cl1.cJsLhv7B3a",
+    "role": "worker",
+    "workerId": 61,
+    "createdAt": 1798028651017
   }
 ]
